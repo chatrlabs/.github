@@ -7,7 +7,7 @@ Chatr Labs is an independent AI research team building open generative AI models
 We develop open-weight fine-tunes, LoRAs, and optimized model releases with a focus on creative flexibility, generation quality, pose diversity, controllable editing, motion, and character consistency.
 
 [![Website](https://img.shields.io/badge/Website-chatrlabs.com-2563eb)](https://chatrlabs.com)
-[![Playground](https://img.shields.io/badge/Playground-Try_it_live-7c3aed)](https://chatrlabs.com/playground)
+[![Playground](https://img.shields.io/badge/Playground-Try_it_live-7c3aed)](https://thechatr.ai/playground)
 [![Hugging Face](https://img.shields.io/badge/Hugging_Face-Models-ffcc4d)](https://huggingface.co/chatrlabs)
 
 ## Featured release
@@ -35,7 +35,7 @@ We are preparing optimized Qwen-Image-2.1 Uncensored Omni checkpoints for **Comf
 
 ## Explore Chatr Labs
 
-- [Live Playground](https://chatrlabs.com/playground)
+- [Live Playground](https://thechatr.ai/playground)
 - [Official Website](https://chatrlabs.com)
 - [Hugging Face Models](https://huggingface.co/chatrlabs/models)
 - Contact: [hello@chatrlabs.com](mailto:hello@chatrlabs.com)
