@@ -10,7 +10,16 @@ We develop open-weight fine-tunes, LoRAs, and optimized model releases with a fo
 [![Playground](https://img.shields.io/badge/Playground-Try_it_live-7c3aed)](https://thechatr.ai/playground)
 [![Hugging Face](https://img.shields.io/badge/Hugging_Face-Models-ffcc4d)](https://huggingface.co/chatrlabs)
 
-## Featured release
+## Featured releases
+
+### [Qwen-Image-2.1 Uncensored Omni Quantized](https://github.com/chatrlabs/Qwen-Image-2.1-Uncensored-Omni)
+
+Our most capable unrestricted Qwen-Image-2.1 release yet: one model, nine precision options, and maximum creative freedom—from near-BF16 fidelity to a 4.2 GB low-VRAM build.
+
+- Transformer-only checkpoints for **ComfyUI** and **GGUF** workflows
+- Includes **BF16, Q8_0, Q6_K, Q5_K_M, Q4_K_M, Q4_0, FP8, INT8 ConvRot, and NVFP4**
+- Supports both text-to-image generation and instruction-based image editing
+- [Download the quantized builds on Hugging Face](https://huggingface.co/chatrlabs/Qwen-Image-2.1-Uncensored-Omni-Quantized)
 
 ### [Qwen-Image-2.1 Uncensored Omni LoRA v0.1](https://github.com/chatrlabs/Qwen-Image-2.1-Uncensored-Omni-LoRA)
 
@@ -21,9 +30,14 @@ One rank-128 LoRA for both **text-to-image generation** and **image editing**, f
 - Tested at **1024 × 1024**, **25 steps**, and **True CFG 4.0**
 - [Download weights and read the model card on Hugging Face](https://huggingface.co/chatrlabs/Qwen-Image-2.1-Uncensored-Omni-LoRA-v0.1)
 
-### Coming soon: optimized quantized builds
+### [ChatrXL Uncensored](https://github.com/chatrlabs/ChatrXL-Uncensored)
 
-We are preparing optimized Qwen-Image-2.1 Uncensored Omni checkpoints for **ComfyUI**, **Diffusers**, and **GGUF** workflows, including FP8, INT8, NF4, NVFP4, and multiple GGUF quantization levels.
+Two complete SDXL/Pony-family checkpoints for unrestricted local image generation: a 20-step quality build and an 8-step DMD2 fast build.
+
+- Choose the **20-step quality build** or the **8-step DMD2 fast build**
+- Complete FP16 checkpoints with the VAE and both text encoders included
+- Standalone single-file models for **ComfyUI** and **Diffusers** workflows
+- [Try ChatrXL live in the Chatr Playground](https://thechatr.ai/playground?model=chatrxl)
 
 ## Research areas
 
